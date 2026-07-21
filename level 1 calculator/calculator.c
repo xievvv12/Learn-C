@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main() {
+int main(void) {
     double  x;
     double c;
     char op;
@@ -13,6 +13,9 @@ int main() {
     scanf(" %c", &op);
 
     switch (op) {
+        default:
+            printf("Неизвестная операция\n");
+            break;
         case '+':
             printf("%lf\n", x + c);
             break;
@@ -25,8 +28,6 @@ int main() {
         case '/':
             if (c == 0.0) {
                 printf("На ноль делить нельзя!!\n");
-            } else if (x == 0.0) {
-                printf('На ноль делить нельзя!!\n'):
             } else {
                 printf("%lf\n", x / c);
             } break;
